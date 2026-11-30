@@ -1,4 +1,4 @@
-# Expense Tracker — DevSecOps Hands-on Lab
+# Expense Tracker — DevSecOps Hands-on
 
 **Stack:** React/Vite + Nginx, Node.js/Express, MongoDB, Docker Compose, GitHub Actions, Trivy, Docker Hub, AWS EC2.
 
